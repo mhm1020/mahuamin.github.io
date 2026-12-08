@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="马华敏 — 四川大学计算机科学与技术本科生，研究方向：多模态大模型 · 长文档问答 · 数据挖掘 | DSInS Best Paper & Best Oral">
-    <meta name="keywords" content="马华敏,Huamin Ma,多模态大模型,MLLM,长文档问答,Long-Document QA,数据挖掘,WakeWIND,DSInS,四川大学">
+    <meta name="description" content="马华敏 (Huamin Ma) — 四川大学计算机科学与技术本科生，研究兴趣：Multimodal Learning · Large Language Models · Data Mining | DSInS Best Paper & Best Oral">
+    <meta name="keywords" content="马华敏,Huamin Ma,Multimodal Learning,Large Language Models,Data Mining,WakeWIND,DSInS,四川大学">
     <meta name="author" content="马华敏">
     <meta property="og:title" content="马华敏 | Huamin Ma">
-    <meta property="og:description" content="四川大学CS本科生 | 研究方向：多模态大模型（长文档问答）· 数据挖掘 | DSInS Best Paper & Best Oral">
+    <meta property="og:description" content="四川大学 CS 本科生 | Multimodal Learning · Large Language Models · Data Mining | DSInS Best Paper & Best Oral">
     <meta property="og:type" content="website">
-    <title>马华敏 Huamin Ma | 个人主页</title>
+    <title>马华敏 Huamin Ma | Academic Homepage</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -17,18 +17,17 @@
 <body>
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#" class="nav-logo">Huamin Ma</a>
+            <a href="#home" class="nav-logo">Huamin Ma</a>
             <button class="menu-toggle" id="menuToggle" aria-label="Menu">
                 <span></span><span></span><span></span>
             </button>
             <ul class="nav-menu" id="navMenu">
-                <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
+                <li><a href="#news">News</a></li>
                 <li><a href="#publications">Publications</a></li>
                 <li><a href="#research">Research</a></li>
                 <li><a href="#interests">Interests</a></li>
-                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#self-assessment">Self-Assessment</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -40,6 +39,7 @@
         <canvas id="particles"></canvas>
         <div class="hero-container">
             <div class="hero-avatar">
+                <!-- 上传个人照片后，可将下方 SVG 替换为: <img src="images/avatar.jpg" alt="Huamin Ma"> -->
                 <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
                     <defs>
                         <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -58,12 +58,15 @@
                 <i class="fas fa-map-marker-alt"></i> 四川大学 · 计算机科学与技术 · 2024级
             </p>
             <p class="hero-bio">
-                Research Focus: <strong>Multimodal Large Language Models</strong> · <strong>Long-Document QA</strong> · <strong>Data Mining</strong>
+                Research Interests: <strong>Multimodal Learning</strong> · <strong>Large Language Models</strong> · <strong>Data Mining</strong>
             </p>
             <div class="hero-links">
                 <button class="hero-link-item" id="copyEmailBtn" title="Click to copy email">
-                    <i class="fas fa-envelope"></i>
+                    <i class="fas fa-envelope"></i> Email
                 </button>
+                <a href="https://github.com/mhm1020" target="_blank" rel="noopener noreferrer" class="hero-link-item">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
                 <a href="cv.pdf?v=20260622c" target="_blank" class="hero-link-item">
                     <i class="fas fa-file-alt"></i> CV
                 </a>
@@ -82,23 +85,24 @@
                 <div class="about-grid">
                     <div class="about-text">
                         <p>
-                            I am an undergraduate student in <strong>Computer Science and Technology</strong> at
-                            <strong>Sichuan University</strong>, with a solid foundation in mathematics and
-                            a strong passion for deep learning and artificial intelligence.
+                            Hi! I am <strong>Huamin Ma (马华敏)</strong>, an undergraduate student in
+                            <strong>Computer Science and Technology</strong> at <strong>Sichuan University</strong>
+                            (Class of 2024), with a solid foundation in mathematics and deep learning.
                         </p>
                         <p>
-                            My current research focuses on <span class="highlight">Multimodal Large Language Models (MLLMs)</span>,
-                            specifically targeting <span class="highlight">Long-Document Question Answering</span> — exploring how
-                            multimodal models perceive, retrieve, and reason across complex multi-page documents
-                            combining dense text, layouts, charts, and visual content.
+                            My broader research interests lie in <span class="highlight">Multimodal Learning</span>,
+                            <span class="highlight">Large Language Models</span>, and
+                            <span class="highlight">Data Mining</span>. I am still actively exploring across deep
+                            learning and foundation models, driven by curiosity about how intelligent systems learn
+                            structured representations and reason over complex real-world data.
                         </p>
                         <p>
-                            Previously, through the Undergraduate Innovation Training Program (大创), I led research
-                            on wind power forecasting and published a first-author paper, <strong>WakeWIND</strong>,
-                            at the EI-indexed conference <strong>DSInS</strong>, where it received both the
-                            <strong>Best Paper Award</strong> and the <strong>Best Oral Presentation Award</strong>.
-                            I remain broadly interested in <span class="highlight">Data Mining</span> and
-                            <span class="highlight">World Models</span>.
+                            I began my research journey through the Undergraduate Innovation Training Program (大创)
+                            on spatio-temporal wind power forecasting, where my first-author paper
+                            <strong>WakeWIND</strong> was accepted by <strong>DSInS 2026</strong> (EI) and honored
+                            with both the <strong>Best Paper Award</strong> and <strong>Best Oral Presentation</strong>.
+                            Currently, I am exploring <strong>Multimodal Large Language Models (MLLMs)</strong>,
+                            working on multimodal long-document understanding and question answering.
                         </p>
                     </div>
                     <div class="about-stats">
@@ -116,7 +120,6 @@
                             <div class="stat-icon"><i class="fas fa-language"></i></div>
                             <div class="stat-value-english">
                                 <span>CET-4 <strong>522</strong></span>
-                                <span class="stat-divider">/</span>
                                 <span>CET-6 <strong>456</strong></span>
                             </div>
                             <div class="stat-label">English Proficiency</div>
@@ -131,81 +134,37 @@
             </div>
         </section>
 
-        <!-- ===== Education ===== -->
-        <section id="education" class="section section-alt">
+        <!-- ===== News ===== -->
+        <section id="news" class="section section-alt">
             <div class="container">
-                <h2 class="section-title">Education</h2>
-
-                <div class="edu-timeline">
-                    <div class="edu-card">
-                        <div class="edu-badge">2024 – Present</div>
-                        <div class="edu-content">
-                            <h3>Sichuan University <span class="edu-location">四川大学</span></h3>
-                            <p class="edu-degree">Undergraduate in Computer Science and Technology</p>
-                            <p class="edu-gpa">GPA: <strong>3.71 / 4.0</strong> (Top 10%)</p>
-                        </div>
-                    </div>
-                </div>
-
-                <h3 class="subsection-title">Core Coursework</h3>
-                <div class="courses-grid">
-                    <div class="course-item">
-                        <div class="course-info">
-                            <i class="fas fa-robot course-icon"></i>
-                            <span>Artificial Intelligence Foundation</span>
-                        </div>
-                        <span class="score">94</span>
-                    </div>
-                    <div class="course-item">
-                        <div class="course-info">
-                            <i class="fas fa-chart-bar course-icon"></i>
-                            <span>Probability &amp; Statistics</span>
-                        </div>
-                        <span class="score">93</span>
-                    </div>
-                    <div class="course-item">
-                        <div class="course-info">
-                            <svg class="course-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 Q8 6 12 12 Q16 18 20 4"/><line x1="4" y1="20" x2="20" y2="20"/></svg>
-                            <span>Calculus</span>
-                        </div>
-                        <span class="score">95</span>
-                    </div>
-                    <div class="course-item">
-                        <div class="course-info">
-                            <svg class="course-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="2"/><line x1="12" y1="6" x2="8" y2="13"/><line x1="12" y1="6" x2="16" y2="13"/><circle cx="8" cy="13" r="2"/><circle cx="16" cy="13" r="2"/><line x1="8" y1="15" x2="5" y2="22"/><line x1="8" y1="15" x2="11" y2="22"/><line x1="16" y1="15" x2="13" y2="22"/><line x1="16" y1="15" x2="19" y2="22"/></svg>
-                            <span>Data Structures &amp; Algorithms</span>
-                        </div>
-                        <span class="score">92</span>
-                    </div>
-                    <div class="course-item">
-                        <div class="course-info">
-                            <svg class="course-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="7" rx="0.5"/><rect x="14" y="4" width="7" height="7" rx="0.5"/><rect x="3" y="14" width="7" height="7" rx="0.5"/><rect x="14" y="14" width="7" height="7" rx="0.5"/></svg>
-                            <span>Linear Algebra</span>
-                        </div>
-                        <span class="score">91</span>
-                    </div>
-                    <div class="course-item">
-                        <div class="course-info">
-                            <svg class="course-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="10" r="5"/><circle cx="15" cy="10" r="5"/><circle cx="12" cy="15" r="4.5"/></svg>
-                            <span>Discrete Mathematics</span>
-                        </div>
-                        <span class="score">88</span>
-                    </div>
-                    <div class="course-item">
-                        <div class="course-info">
-                            <svg class="course-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><text x="12" y="16.5" text-anchor="middle" font-size="8" font-weight="bold" fill="currentColor" stroke="none" font-family="monospace">C++</text></svg>
-                            <span>OOP (C++)</span>
-                        </div>
-                        <span class="score">88</span>
-                    </div>
-                </div>
-
-                <h3 class="subsection-title">Honors &amp; Awards</h3>
-                <div class="honors-list">
-                    <div class="honor-item honor-featured"><i class="fas fa-crown"></i> Best Paper Award · DSInS 2026 (EI)</div>
-                    <div class="honor-item honor-featured"><i class="fas fa-microphone"></i> Best Oral Presentation Award · DSInS 2026 (EI)</div>
-                    <div class="honor-item"><i class="fas fa-medal"></i> National Endeavor Scholarship (国家励志奖学金) · 2025</div>
-                    <div class="honor-item"><i class="fas fa-trophy"></i> University First-Class Individual Scholarship (学校单项一等奖) · 2025</div>
+                <h2 class="section-title">News</h2>
+                <div class="news-box">
+                    <ul class="news-list">
+                        <li class="news-item">
+                            <span class="news-date">2026</span>
+                            <div class="news-content">
+                                🎉 Our first-author paper <strong>WakeWIND</strong> was accepted by <strong>DSInS 2026</strong> (EI-indexed) and received both the <span class="news-award">Best Paper Award</span> and <span class="news-award">Best Oral Presentation Award</span>!
+                            </div>
+                        </li>
+                        <li class="news-item">
+                            <span class="news-date">2026</span>
+                            <div class="news-content">
+                                🔬 Started exploring <strong>Multimodal Large Language Models (MLLMs)</strong>, currently focusing on long-document understanding and question answering.
+                            </div>
+                        </li>
+                        <li class="news-item">
+                            <span class="news-date">2026</span>
+                            <div class="news-content">
+                                🚀 Led the Undergraduate Innovation Training Program (大创) project on wind power forecasting with dynamic wake graph learning and NWP bias calibration.
+                            </div>
+                        </li>
+                        <li class="news-item">
+                            <span class="news-date">2025</span>
+                            <div class="news-content">
+                                🏆 Awarded the <strong>National Endeavor Scholarship (国家励志奖学金)</strong> and <strong>University First-Class Individual Scholarship (学校单项一等奖)</strong>.
+                            </div>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
@@ -215,13 +174,13 @@
             <div class="container">
                 <h2 class="section-title">Publications</h2>
                 <p class="section-subtitle">
-                    Peer-Reviewed Academic Publications
+                    Selected Peer-Reviewed Publications
                 </p>
 
                 <div class="pub-list">
                     <article class="pub-card">
                         <div class="pub-header">
-                            <span class="pub-venue">DSInS 2026 · EI-Indexed</span>
+                            <span class="pub-venue">[DSInS'26 · EI]</span>
                             <div class="pub-awards">
                                 <span class="pub-award-badge"><i class="fas fa-trophy"></i> Best Paper Award</span>
                                 <span class="pub-award-badge"><i class="fas fa-microphone"></i> Best Oral Presentation</span>
@@ -231,24 +190,24 @@
                             WakeWIND: Dynamic Wake Graph Learning with NWP Bias Calibration for Wind Power Forecasting
                         </h3>
                         <p class="pub-authors">
-                            <strong>Huamin Ma</strong> <span class="author-role">(First Author)</span>, et al.
+                            <strong class="author-self">Huamin Ma</strong> <span class="author-role">(First Author)</span>, et al.
                         </p>
                         <p class="pub-meta">
                             <i class="fas fa-book-open"></i>
-                            International Conference on Digital Society and Intelligent Systems (DSInS), EI-Indexed Conference · Derived from Undergraduate Innovation Training Program (大创)
+                            International Conference on Digital Society and Intelligent Systems (DSInS 2026), EI Compendex Indexed · Originated from Undergraduate Innovation Training Program (大创)
                         </p>
                         <div class="research-tags">
                             <span>Wind Power Forecasting</span>
                             <span>Dynamic Wake Graph Learning</span>
                             <span>NWP Bias Calibration</span>
-                            <span>Spatio-Temporal Learning</span>
+                            <span>Spatio-Temporal Modeling</span>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- ===== Research ===== -->
+        <!-- ===== Research Experience ===== -->
         <section id="research" class="section section-alt">
             <div class="container">
                 <h2 class="section-title">Research Experience</h2>
@@ -257,23 +216,22 @@
                     <article class="research-card research-card-current">
                         <div class="research-header">
                             <span class="research-badge research-badge-active">2026 &ndash; Present</span>
-                            <h3>Multimodal Large Language Models for Long-Document Question Answering</h3>
+                            <h3>Multimodal Long-Document Understanding &amp; Question Answering</h3>
                         </div>
                         <p class="research-role">
-                            <i class="fas fa-flask"></i> Undergraduate Researcher · Multimodal Large Language Models (MLLMs)
+                            <i class="fas fa-flask"></i> Ongoing Exploration · Multimodal Large Language Models (MLLMs)
                         </p>
                         <p class="research-desc">
-                            Currently conducting research on <em>Multimodal Large Language Models (MLLMs)</em>
-                            with a primary focus on <em>Long-Document Question Answering (Long-Document QA)</em>.
-                            Investigating how vision-language models efficiently process, localize evidence within,
-                            and perform multi-page reasoning across long multimodal documents containing dense text,
-                            complex layouts, tables, and charts.
+                            Exploring <em>Multimodal Large Language Models (MLLMs)</em> through the lens of
+                            <em>Long-Document Question Answering</em>. Investigating how vision-language foundation
+                            models effectively process multi-page visual-textual documents, localize key evidence
+                            across dense layouts, tables, and charts, and perform faithful cross-page reasoning.
                         </p>
                         <div class="research-tags">
-                            <span>Multimodal LLMs</span>
+                            <span>MLLMs</span>
+                            <span>Long-Context Understanding</span>
                             <span>Long-Document QA</span>
-                            <span>Vision-Language Reasoning</span>
-                            <span>Document Understanding</span>
+                            <span>Multimodal Reasoning</span>
                         </div>
                     </article>
 
@@ -286,21 +244,19 @@
                             <i class="fas fa-user-tie"></i> Principal Investigator &amp; First Author · Undergraduate Innovation Training Program (大创)
                         </p>
                         <p class="research-desc">
-                            Led an Undergraduate Innovation Training Program (大创) research project on wind power
-                            forecasting, addressing both complex aerodynamic wake interactions among turbines and
-                            systematic biases in Numerical Weather Prediction (NWP) forecasts. Proposed
-                            <em>WakeWIND</em>, combining <em>dynamic wake graph learning</em> to capture evolving
-                            spatial dependencies across wind farms with <em>NWP bias calibration</em> to refine
-                            meteorological guidance. Based on this work, published a first-author paper at the
-                            EI-indexed conference <strong>DSInS</strong>, earning both the
-                            <strong>Best Paper Award</strong> and the <strong>Best Oral Presentation Award</strong>.
+                            Led an Undergraduate Innovation Training Program (大创) project on wind power forecasting,
+                            addressing aerodynamic wake interactions among wind turbines and systematic biases in
+                            Numerical Weather Prediction (NWP) forecasts. Proposed <em>WakeWIND</em>, combining
+                            <em>dynamic wake graph learning</em> to capture evolving inter-turbine spatial dependencies
+                            with <em>NWP bias calibration</em> to refine meteorological guidance. Published as a
+                            first-author paper at <strong>DSInS 2026 (EI)</strong>, receiving both the
+                            <strong>Best Paper Award</strong> and <strong>Best Oral Presentation Award</strong>.
                         </p>
                         <div class="research-tags">
                             <span>Undergraduate Innovation Program (大创)</span>
                             <span>Dynamic Graph Learning</span>
                             <span>NWP Bias Calibration</span>
                             <span>Time Series</span>
-                            <span>Best Paper &amp; Best Oral</span>
                         </div>
                     </article>
 
@@ -313,16 +269,13 @@
                             <i class="fas fa-code"></i> Programmer · CUMCM Mathematical Modeling Contest
                         </p>
                         <p class="research-desc">
-                            To address a noninvasive prenatal testing optimization problem in the 2025 CUMCM,
-                            1) <em><strong>multiple regression</strong></em> was used to model and test the
-                            relationship between DNA concentration, gestational age, and BMI;
-                            2) <em><strong>K-means clustering</strong></em> was employed to optimize the
-                            timing through BMI grouping;
-                            3) <em><strong>random survival forest</strong></em> was utilized to integrate
-                            age and height for predicting success rates, optimizing the detection window
-                            and handling censored data;
-                            4) <em><strong>random forest classification</strong></em> was applied to
-                            achieve high-dimensional discrimination of trisomy in female fetuses.
+                            To address a noninvasive prenatal testing optimization problem in the 2025 CUMCM:
+                            1) used <em>multiple regression</em> to model the relationship between DNA concentration,
+                            gestational age, and BMI;
+                            2) applied <em>K-means clustering</em> to optimize screening timing across BMI groups;
+                            3) built a <em>random survival forest</em> integrating age and height to predict success
+                            rates while handling censored data;
+                            4) utilized <em>random forest classification</em> for high-dimensional trisomy discrimination.
                         </p>
                         <div class="research-tags">
                             <span>Mathematical Modeling</span>
@@ -340,32 +293,47 @@
             <div class="container">
                 <h2 class="section-title">Research Interests</h2>
                 <p class="section-subtitle">
-                    Core Research Areas &amp; Ongoing Exploration
+                    Broad Directions I Am Exploring
                 </p>
 
                 <div class="interests-grid">
                     <div class="interest-card">
                         <div class="interest-icon"><i class="fas fa-layer-group"></i></div>
-                        <h3>Multimodal Large Language Models</h3>
+                        <h3>Multimodal Learning</h3>
                         <p>
-                            Focused on how vision-language and multimodal large language models understand,
-                            retrieve, and reason over complex inputs, especially for Long-Document Question
-                            Answering across multi-page visual and textual content.
+                            <strong>Vision-Language &amp; Cross-Modal Understanding:</strong> Investigating how
+                            models align and reason across heterogeneous visual, layout, and textual modalities
+                            for richer real-world comprehension.
+                        </p>
+                        <div class="interest-topics">
+                            <span>Vision-Language</span>
+                            <span>Cross-Modal Alignment</span>
+                            <span>Multimodal Reasoning</span>
+                        </div>
+                    </div>
+
+                    <div class="interest-card">
+                        <div class="interest-icon"><i class="fas fa-brain"></i></div>
+                        <h3>Large Language Models</h3>
+                        <p>
+                            <strong>MLLMs &amp; Long-Context Reasoning:</strong> Exploring how multimodal
+                            foundation models process long contexts, ground key evidence, and generalize to
+                            complex downstream tasks such as long-document QA.
                         </p>
                         <div class="interest-topics">
                             <span>MLLMs</span>
-                            <span>Long-Document QA</span>
-                            <span>Vision-Language</span>
+                            <span>Long-Context Modeling</span>
+                            <span>Document Intelligence</span>
                         </div>
                     </div>
 
                     <div class="interest-card">
                         <div class="interest-icon"><i class="fas fa-database"></i></div>
-                        <h3>Data Mining &amp; Spatio-Temporal Learning</h3>
+                        <h3>Data Mining</h3>
                         <p>
-                            Interested in discovering structured patterns from real-world sequential and
-                            graph-structured data through dynamic graph learning, representation learning,
-                            and bias-calibrated forecasting.
+                            <strong>Spatio-Temporal &amp; Graph Learning:</strong> Uncovering structured
+                            patterns from sequential and graph-structured real-world data through dynamic
+                            graph modeling, representation learning, and bias calibration.
                         </p>
                         <div class="interest-topics">
                             <span>Graph Learning</span>
@@ -373,90 +341,56 @@
                             <span>Representation Learning</span>
                         </div>
                     </div>
-
-                    <div class="interest-card">
-                        <div class="interest-icon"><i class="fas fa-globe-americas"></i></div>
-                        <h3>World Models</h3>
-                        <p>
-                            Interested in how AI systems build structured representations of the physical
-                            world, enabling spatial reasoning, scene understanding, and interaction with
-                            complex environments.
-                        </p>
-                        <div class="interest-topics">
-                            <span>Spatial Intelligence</span>
-                            <span>3D Scene Understanding</span>
-                            <span>Neural Scene Representation</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Learning -->
-                <div class="learning-section">
-                    <h3 class="subsection-title">Currently Exploring</h3>
-                    <div class="learning-grid">
-                        <div class="learning-item">
-                            <div class="learning-check"><i class="fas fa-spinner fa-pulse"></i></div>
-                            <div><strong>Long-Document QA</strong> — multi-page retrieval, layout-aware reasoning, and evidence grounding</div>
-                        </div>
-                        <div class="learning-item">
-                            <div class="learning-check"><i class="fas fa-spinner fa-pulse"></i></div>
-                            <div><strong>Multimodal LLMs</strong> — vision-language alignment, long-context modeling, and visual token efficiency</div>
-                        </div>
-                        <div class="learning-item">
-                            <div class="learning-check"><i class="fas fa-spinner fa-pulse"></i></div>
-                            <div><strong>PyTorch &amp; Deep Learning</strong> — developing and benchmarking multimodal and graph-based architectures</div>
-                        </div>
-                        <div class="learning-item">
-                            <div class="learning-check"><i class="fas fa-spinner fa-pulse"></i></div>
-                            <div><strong>Paper Reading</strong> — CVPR, ACL, NeurIPS, ICML, ICLR, KDD</div>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- ===== Skills ===== -->
-        <section id="skills" class="section section-alt">
+        <!-- ===== Education, Honors & Skills ===== -->
+        <section id="education" class="section section-alt">
             <div class="container">
-                <h2 class="section-title">Skills</h2>
-                <p class="section-subtitle">
-                    Tools &amp; Technologies I Work With
-                </p>
+                <h2 class="section-title">Education &amp; Background</h2>
 
-                <div class="skills-showcase">
-                    <div class="skill-highlight">
-                        <div class="skill-icon-big"><i class="fab fa-python"></i></div>
-                        <h3>Python</h3>
-                        <p>Primary language for data analysis, machine learning, and research prototyping</p>
-                    </div>
-                    <div class="skill-highlight">
-                        <div class="skill-icon-big"><i class="fas fa-fire"></i></div>
-                        <h3>PyTorch</h3>
-                        <p>Deep learning framework for model development and experimentation</p>
-                    </div>
-                    <div class="skill-highlight">
-                        <div class="skill-icon-big"><i class="fas fa-code"></i></div>
-                        <h3>C / C++</h3>
-                        <p>Strong foundation in systems programming and algorithmic problem-solving</p>
-                    </div>
-                    <div class="skill-highlight">
-                        <div class="skill-icon-big"><i class="fas fa-code-branch"></i></div>
-                        <h3>Git / GitHub</h3>
-                        <p>Version control and collaborative development</p>
-                    </div>
-                    <div class="skill-highlight">
-                        <div class="skill-icon-big"><i class="fas fa-file-alt"></i></div>
-                        <h3>LaTeX</h3>
-                        <p>Academic writing and professional document preparation</p>
+                <div class="edu-timeline">
+                    <div class="edu-card">
+                        <div class="edu-badge">2024 &ndash; Present</div>
+                        <div class="edu-content">
+                            <h3>Sichuan University <span class="edu-location">四川大学</span></h3>
+                            <p class="edu-degree">B.Eng. in Computer Science and Technology (Undergraduate)</p>
+                            <p class="edu-gpa">GPA: <strong>3.71 / 4.0</strong> (Top 10%) &nbsp;·&nbsp; CET-4: <strong>522</strong> &nbsp;/&nbsp; CET-6: <strong>456</strong></p>
+                        </div>
                     </div>
                 </div>
 
-                <div class="tools-bar">
-                    <span class="tool-tag"><i class="fab fa-python"></i> Python</span>
-                    <span class="tool-tag"><i class="fas fa-code"></i> C / C++</span>
-                    <span class="tool-tag"><i class="fas fa-fire"></i> PyTorch</span>
-                    <span class="tool-tag"><i class="fas fa-code-branch"></i> Git / GitHub</span>
-                    <span class="tool-tag"><i class="fas fa-file-alt"></i> LaTeX</span>
+                <h3 class="subsection-title">Honors &amp; Awards</h3>
+                <div class="honors-list">
+                    <div class="honor-item honor-featured"><i class="fas fa-crown"></i> Best Paper Award · DSInS 2026 (EI)</div>
+                    <div class="honor-item honor-featured"><i class="fas fa-microphone"></i> Best Oral Presentation Award · DSInS 2026 (EI)</div>
+                    <div class="honor-item"><i class="fas fa-medal"></i> National Endeavor Scholarship (国家励志奖学金) · 2025</div>
+                    <div class="honor-item"><i class="fas fa-trophy"></i> University First-Class Individual Scholarship (学校单项一等奖) · 2025</div>
+                </div>
+
+                <div class="compact-info-grid">
+                    <div class="compact-panel">
+                        <h3 class="compact-panel-title"><i class="fas fa-book"></i> Core Coursework</h3>
+                        <div class="course-pills">
+                            <span class="course-pill">Calculus <strong>95</strong></span>
+                            <span class="course-pill">AI Foundation <strong>94</strong></span>
+                            <span class="course-pill">Probability &amp; Statistics <strong>93</strong></span>
+                            <span class="course-pill">Data Structures &amp; Algorithms <strong>92</strong></span>
+                            <span class="course-pill">Linear Algebra <strong>91</strong></span>
+                            <span class="course-pill">Discrete Mathematics <strong>88</strong></span>
+                            <span class="course-pill">OOP (C++) <strong>88</strong></span>
+                        </div>
+                    </div>
+
+                    <div class="compact-panel">
+                        <h3 class="compact-panel-title"><i class="fas fa-terminal"></i> Technical Skills</h3>
+                        <ul class="skills-compact-list">
+                            <li><strong>Programming:</strong> Python, C / C++</li>
+                            <li><strong>Deep Learning:</strong> PyTorch, Transformers, GNNs, MLLMs</li>
+                            <li><strong>Data &amp; Tools:</strong> NumPy, Pandas, Matplotlib, Git / GitHub, Linux, LaTeX</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </section>
@@ -485,7 +419,6 @@
                         <h3>Strong Logical Thinking &amp; Math Foundation</h3>
                         <p>Possess an in-depth understanding of the core mathematical principles behind common machine learning models, and excel at systematically organizing data flows and algorithmic pipelines.</p>
                     </div>
-
                 </div>
             </div>
         </section>
@@ -519,7 +452,7 @@
                 <div class="contact-cta">
                     <p>
                         <i class="fas fa-hand-sparkles"></i>
-                        Always open to <strong>research collaborations and academic exchange</strong> in Multimodal Large Language Models, Long-Document QA, and Data Mining.
+                        Open to <strong>research collaborations and academic exchange</strong> in Multimodal Learning, Large Language Models, and Data Mining.
                         Feel free to get in touch!
                     </p>
                 </div>

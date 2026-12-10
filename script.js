@@ -126,7 +126,7 @@ document.querySelectorAll(
 const copyEmailBtn = document.getElementById('copyEmailBtn');
 if (copyEmailBtn) {
     copyEmailBtn.addEventListener('click', () => {
-        const email = '2024141460317@stu.scu.edu.cn';
+        const email = 'huaminma2006@gmail.com';
         navigator.clipboard.writeText(email).then(() => {
             let toast = document.querySelector('.copy-toast');
             if (!toast) {
@@ -134,7 +134,7 @@ if (copyEmailBtn) {
                 toast.className = 'copy-toast';
                 document.body.appendChild(toast);
             }
-            toast.textContent = 'Email copied! 2024141460317@stu.scu.edu.cn';
+            toast.textContent = 'Email copied! huaminma2006@gmail.com';
             toast.classList.add('show');
             clearTimeout(toast._timeout);
             toast._timeout = setTimeout(() => {

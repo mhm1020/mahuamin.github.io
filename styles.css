@@ -388,6 +388,13 @@ body {
     font-variant-numeric: tabular-nums;
 }
 .news-content strong { color: var(--text); }
+.news-content a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    font-weight: 500;
+}
+.news-content a:hover { color: var(--primary-dark); }
 .news-award {
     color: #B45309;
     font-weight: 600;
@@ -638,6 +645,48 @@ body {
 }
 .pub-card .research-tags span {
     background: var(--bg);
+}
+.pub-role-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    border-radius: 100px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+.pub-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.pub-links {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+.pub-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.3rem 0.85rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+.pub-link-btn:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+    transform: translateY(-1px);
 }
 
 /* Research */
